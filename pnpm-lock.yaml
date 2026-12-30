@@ -13,7 +13,7 @@ importers:
         version: 1.9.0(@date-fns/tz@1.4.1)(@types/react@19.3.0)(date-fns@4.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@next/third-parties':
         specifier: 16.5.3
-        version: 16.5.3(next@16.5.3(@babel/core@7.29.7)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 16.5.3(next@16.5.3(@babel/core@7.29.7)(@types/node@24.19.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -25,7 +25,7 @@ importers:
         version: 1.17.0(react@19.3.1)
       next:
         specifier: 16.5.3
-        version: 16.5.3(@babel/core@7.29.7)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.3(@babel/core@7.29.7)(@types/node@24.19.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -36,21 +36,21 @@ importers:
         specifier: ^19
         version: 19.3.1(react@19.3.1)
       shadcn:
-        specifier: ^4.24.1
+        specifier: ^4.11.0
         version: 4.24.1
       tailwind-merge:
         specifier: ^3.3.1
         version: 3.7.0
       tw-animate-css:
-        specifier: ^1.5.0
+        specifier: ^1.4.0
         version: 1.5.0
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.3
         version: 4.3.4
       '@types/node':
-        specifier: ^24
-        version: 24.19.4
+        specifier: ^24.19.5
+        version: 24.19.5
       '@types/react':
         specifier: ^19
         version: 19.3.0
@@ -716,8 +716,8 @@ packages:
   '@ts-morph/common@0.29.1':
     resolution: {integrity: sha512-P6hGYQ+taPsxmoY4svs0uFNiaLdOPDE+F5FqTBwoA76x8HmEggQXbEhSo78ZsyrGzUxbQfdr/5P7lHYUHF0r2Q==}
 
-  '@types/node@24.19.4':
-    resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
+  '@types/node@24.19.5':
+    resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
 
   '@types/react-dom@19.3.0':
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
@@ -2040,9 +2040,9 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.3':
     optional: true
 
-  '@next/third-parties@16.5.3(next@16.5.3(@babel/core@7.29.7)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@next/third-parties@16.5.3(next@16.5.3(@babel/core@7.29.7)(@types/node@24.19.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      next: 16.5.3(@babel/core@7.29.7)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.3(@babel/core@7.29.7)(@types/node@24.19.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       third-party-capital: 1.0.20
 
@@ -2175,7 +2175,7 @@ snapshots:
       path-browserify: 1.0.1
       tinyglobby: 0.2.17
 
-  '@types/node@24.19.4':
+  '@types/node@24.19.5':
     dependencies:
       undici-types: 7.24.6
 
@@ -2551,7 +2551,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  next@16.5.3(@babel/core@7.29.7)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.3(@babel/core@7.29.7)(@types/node@24.19.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
@@ -2571,7 +2571,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.3
       '@next/swc-win32-arm64-msvc': 16.5.3
       '@next/swc-win32-x64-msvc': 16.5.3
-      sharp: 0.35.6(@types/node@24.19.4)
+      sharp: 0.35.6(@types/node@24.19.5)
     transitivePeerDependencies:
       - '@babel/core'
       - '@next/safe-image-optimization-wasm32'
@@ -2744,7 +2744,7 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  sharp@0.35.6(@types/node@24.19.4):
+  sharp@0.35.6(@types/node@24.19.5):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -2775,7 +2775,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
     optional: true
 
   shebang-command@2.0.0:
